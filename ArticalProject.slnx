@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ArticalProject.Core/ArticalProject.Core.csproj" />
+  <Project Path="ArticalProject.Data/ArticalProject.Data.csproj" />
+  <Project Path="ArticalProject.Test/ArticalProject.Test.csproj" />
+  <Project Path="ArticalProject/ArticalProject.csproj" />
+</Solution>

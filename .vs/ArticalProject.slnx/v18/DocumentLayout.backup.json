@@ -1,0 +1,973 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\allusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\allusers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.data\\sqlserveref\\authorentity .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|solutionrelative:articalproject.data\\sqlserveref\\authorentity .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\allusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\allusers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\article.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\article.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\article.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\article.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\post\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\post\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\author\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\author\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\adminindex.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\adminindex.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\author\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\author\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\coreview\\authorview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\coreview\\authorview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\post\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\post\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\post\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD895798-69A4-19EC-07A2-DF984AA11102}|ArticalProject.Core\\ArticalProject.Core.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.core\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD895798-69A4-19EC-07A2-DF984AA11102}|ArticalProject.Core\\ArticalProject.Core.csproj|solutionrelative:articalproject.core\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\coreview\\authorpostview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\coreview\\authorpostview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\post\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\post\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.data\\sqlserveref\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|solutionrelative:articalproject.data\\sqlserveref\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.data\\sqlserveref\\authorpostentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|solutionrelative:articalproject.data\\sqlserveref\\authorpostentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD895798-69A4-19EC-07A2-DF984AA11102}|ArticalProject.Core\\ArticalProject.Core.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.core\\authorpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD895798-69A4-19EC-07A2-DF984AA11102}|ArticalProject.Core\\ArticalProject.Core.csproj|solutionrelative:articalproject.core\\authorpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.data\\idatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|solutionrelative:articalproject.data\\idatahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\post\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\post\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.data\\sqlserveref\\categoryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|solutionrelative:articalproject.data\\sqlserveref\\categoryentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD895798-69A4-19EC-07A2-DF984AA11102}|ArticalProject.Core\\ArticalProject.Core.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.core\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD895798-69A4-19EC-07A2-DF984AA11102}|ArticalProject.Core\\ArticalProject.Core.csproj|solutionrelative:articalproject.core\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\author\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\author\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\code\\fileshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\code\\fileshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.data\\articalproject.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|solutionrelative:articalproject.data\\articalproject.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\pages\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\registerconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\registerconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\registerconfirmation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\registerconfirmation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\code\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\code\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\forgotpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\forgotpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\lockout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\lockout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7885D34-2B2E-C41A-8A3B-DAB872D1F673}|ArticalProject\\ArticalProject.csproj|solutionrelative:articalproject\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|c:\\users\\mahmoud\\desktop\\projects\\articalproject\\articalproject.data\\migrations\\20261107150312_addauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{85D91AE1-6AC5-102C-03AB-700A3716DFF5}|ArticalProject.Data\\ArticalProject.Data.csproj|solutionrelative:articalproject.data\\migrations\\20261107150312_addauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "ArticalProject\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswIsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T14:22:25.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-28T14:17:03.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Article.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Article.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\Article.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Article.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\Article.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-28T15:26:47.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AllUsers.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AllUsers.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\AllUsers.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AllUsers.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\AllUsers.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-28T15:31:19.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthorEntity .cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\AuthorEntity .cs",
+              "RelativeDocumentMoniker": "ArticalProject.Data\\SqlServerEF\\AuthorEntity .cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\AuthorEntity .cs",
+              "RelativeToolTip": "ArticalProject.Data\\SqlServerEF\\AuthorEntity .cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAADwv18AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T13:32:18.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Program.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Program.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Program.cs",
+              "RelativeToolTip": "ArticalProject\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwDIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T14:26:17.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T15:11:44.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAqwFEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-28T14:13:25.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAqwIcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-28T16:03:57.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Post\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Delete.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Post\\Delete.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAADwvyAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T14:00:44.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "ArticalProject\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAAAE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T14:24:08.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Author\\Index.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Author\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Author\\Index.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Author\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-09T14:48:26.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AdminIndex.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\AdminIndex.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AdminIndex.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\AdminIndex.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAqwD0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-28T16:06:07.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-06T13:03:19.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AllUsers.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AllUsers.cshtml.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\AllUsers.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AllUsers.cshtml.cs",
+              "RelativeToolTip": "ArticalProject\\Pages\\AllUsers.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T14:37:37.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Article.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Article.cshtml.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\Article.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Article.cshtml.cs",
+              "RelativeToolTip": "ArticalProject\\Pages\\Article.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T13:30:50.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-27T13:51:41.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ArticalProject\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T02:54:04.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminIndex.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AdminIndex.cshtml.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\AdminIndex.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\AdminIndex.cshtml.cs",
+              "RelativeToolTip": "ArticalProject\\Pages\\AdminIndex.cshtml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T16:09:23.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Controllers\\PostController.cs",
+              "RelativeToolTip": "ArticalProject\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T14:37:44.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthorView.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\CoreView\\AuthorView.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\CoreView\\AuthorView.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\CoreView\\AuthorView.cs",
+              "RelativeToolTip": "ArticalProject\\CoreView\\AuthorView.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T15:41:49.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Author\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Author\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Author\\Edit.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Author\\Edit.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-09T15:45:57.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AuthorPost.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Core\\AuthorPost.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Core\\AuthorPost.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Core\\AuthorPost.cs",
+              "RelativeToolTip": "ArticalProject.Core\\AuthorPost.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T14:09:33.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AuthorPostEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\AuthorPostEntity.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Data\\SqlServerEF\\AuthorPostEntity.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\AuthorPostEntity.cs",
+              "RelativeToolTip": "ArticalProject.Data\\SqlServerEF\\AuthorPostEntity.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T13:56:07.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAMsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T14:24:47.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Core\\Author.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Core\\Author.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Core\\Author.cs",
+              "RelativeToolTip": "ArticalProject.Core\\Author.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T03:39:01.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Index.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Post\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Index.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Post\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T14:39:37.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Create.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Post\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Create.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Post\\Create.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwC8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T14:08:49.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IDataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\IDataHelper.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Data\\IDataHelper.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\IDataHelper.cs",
+              "RelativeToolTip": "ArticalProject.Data\\IDataHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T13:42:54.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Post\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Edit.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Post\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T13:20:34.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StartUp.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\StartUp.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\StartUp.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\StartUp.cs",
+              "RelativeToolTip": "ArticalProject\\StartUp.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDAAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T14:31:00.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AuthorPostView.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\CoreView\\AuthorPostView.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\CoreView\\AuthorPostView.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\CoreView\\AuthorPostView.cs",
+              "RelativeToolTip": "ArticalProject\\CoreView\\AuthorPostView.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAgwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T14:13:39.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\DBContext.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Data\\SqlServerEF\\DBContext.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\DBContext.cs",
+              "RelativeToolTip": "ArticalProject.Data\\SqlServerEF\\DBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:20:28.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CategoryEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\CategoryEntity.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Data\\SqlServerEF\\CategoryEntity.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\SqlServerEF\\CategoryEntity.cs",
+              "RelativeToolTip": "ArticalProject.Data\\SqlServerEF\\CategoryEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:58:54.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Details.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Post\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Post\\Details.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Post\\Details.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T14:04:33.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Core\\Category.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Core\\Category.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Core\\Category.cs",
+              "RelativeToolTip": "ArticalProject.Core\\Category.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwBMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T14:49:13.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\appsettings.json",
+              "RelativeDocumentMoniker": "ArticalProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\appsettings.json",
+              "RelativeToolTip": "ArticalProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-10-29T13:49:21.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Author\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Author\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Author\\Delete.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Author\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-10T22:00:05.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FilesHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Code\\FilesHelper.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Code\\FilesHelper.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Code\\FilesHelper.cs",
+              "RelativeToolTip": "ArticalProject\\Code\\FilesHelper.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T20:34:13.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-29T15:05:13.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20261107150312_AddAuthor.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\Migrations\\20261107150312_AddAuthor.cs",
+              "RelativeDocumentMoniker": "ArticalProject.Data\\Migrations\\20261107150312_AddAuthor.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\Migrations\\20261107150312_AddAuthor.cs",
+              "RelativeToolTip": "ArticalProject.Data\\Migrations\\20261107150312_AddAuthor.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwDkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T15:03:16.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ArticalProject.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\ArticalProject.Data.csproj",
+              "RelativeDocumentMoniker": "ArticalProject.Data\\ArticalProject.Data.csproj",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject.Data\\ArticalProject.Data.csproj",
+              "RelativeToolTip": "ArticalProject.Data\\ArticalProject.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-06T13:48:20.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-07T02:55:52.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-06T18:25:46.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "ArticalProject\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-06T17:04:54.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T14:35:41.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAApwIUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T14:41:37.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-02T14:26:49.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ConfirmEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T12:31:12.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Data\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "ArticalProject\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T15:36:03.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RegisterConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-29T15:10:21.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Pages\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "ArticalProject\\Pages\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-29T15:12:29.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T14:45:21.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Lockout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T14:46:40.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RegisterConfirmation.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml.cs",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\RegisterConfirmation.cshtml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAwwD4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-02T13:50:06.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T14:50:28.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Code\\EmailSender.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Code\\EmailSender.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Code\\EmailSender.cs",
+              "RelativeToolTip": "ArticalProject\\Code\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T20:49:31.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ForgotPasswordConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPasswordConfirmation.cshtml",
+              "RelativeDocumentMoniker": "ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPasswordConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPasswordConfirmation.cshtml",
+              "RelativeToolTip": "ArticalProject\\Areas\\Identity\\Pages\\Account\\ForgotPasswordConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-30T14:53:15.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ArticalProject\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Mahmoud\\Desktop\\projects\\ArticalProject\\ArticalProject\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ArticalProject\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T13:44:59.718Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
